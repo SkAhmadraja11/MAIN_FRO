@@ -1,0 +1,65 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  /* Music-themed gradient background */
+  background: linear-gradient(135deg, #1e3c72, #2a5298); /* blue gradient */
+  color: #ffffff; /* text contrasts well on darker background */
+  margin: 0;
+  padding: 0;
+  background-image: url('https://www.transparenttextures.com/patterns/music-notes.png'); /* subtle music notes texture */
+  background-repeat: repeat;
+  background-size: 100px 100px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95); /* slightly transparent white to show background */
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn {
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #e55a50;
+  transform: scale(1.05);
+}
+
+.input-field {
+  background: #f1f1f1; 
+  border: none;
+  border-radius: 4px;
+  padding: 10px;
+  color: #333333;
+  width: 100%;
+}
+
+.input-field:focus {
+  outline: none;
+  background: #eaeaea;
+}
+
+.error {
+  color: #ff4444;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}

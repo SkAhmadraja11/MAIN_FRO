@@ -1,0 +1,250 @@
+/* ====== Page Container ====== */
+.song-search-page {
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #ffffff;
+    min-height: 100vh;
+    padding-bottom: 100px; /* ensures content not hidden behind player */
+}
+
+/* ====== Header ====== */
+.search-header {
+    text-align: center;
+    margin-bottom: 40px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* softer shadow */
+}
+
+.search-header h1 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    background: linear-gradient(45deg, #667eea, #764ba2); /* gradient text */
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Unique color when Search page is opened */
+.search-header h1.search-active {
+    background: none !important;
+    background-clip: unset !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: unset !important;
+    color: #ff6f61 !important; /* unique accent color */
+    text-shadow: 0 3px 10px rgba(255,111,97,0.12);
+}
+
+/* ====== Form & Filters ====== */
+.search-form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* softer shadow */
+}
+
+.search-filters {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.filter-select {
+    padding: 12px 20px;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    background: #ffffff;
+    font-size: 16px;
+    min-width: 180px;
+    transition: all 0.3s ease;
+}
+
+.filter-select:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.2);
+}
+
+/* ====== Search Bar ====== */
+.search-bar {
+    display: flex;
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* softer shadow */
+}
+
+.search-input {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+    background: #ffffff;
+}
+
+.search-btn {
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #ff6f61; /* match Create Playlist accent */
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+}
+.search-btn:hover {
+    background: #e55a50;
+}
+
+.reset-btn {
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #f1f1f1;
+    color: #333;
+    border: none;
+    border-radius: 8px;
+}
+
+/* ====== Results & Recommended Sections ====== */
+.results-section,
+.recommended-section {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* softer shadow */
+}
+
+.results-section h2,
+.recommended-section h2 {
+    color: #333;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+/* ====== Category & Song Cards ====== */
+.category-title {
+    color: #555;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 5px solid #207682;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.songs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.song-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* softer shadow */
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+}
+
+.song-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12); /* subtle hover shadow */
+}
+
+/* ====== Song Info ====== */
+.song-info {
+    padding: 20px;
+}
+
+.song-name {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.2em;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.song-artist {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.song-genre,
+.song-album,
+.song-year {
+    color: #6c757d;
+    font-size: 0.9em;
+}
+
+/* ====== Song Actions Buttons ====== */
+.play-btn, .add-btn {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+/* ====== Playlist Section ====== */
+.playlist-section {
+    margin: 20px 0;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* soft shadow */
+}
+
+/* ====== Dialogs ====== */
+.MuiDialog-paper {
+    border-radius: 12px;
+    background: #ffffff; /* white background */
+}
+
+/* ====== Audio Player ====== */
+.audio-player-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #34495e;
+    z-index: 1000;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+    .playlist-section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .song-actions {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
